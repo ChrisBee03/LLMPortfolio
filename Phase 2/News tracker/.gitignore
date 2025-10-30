@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+uploads/
+chroma_db/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+venv/
+.toml
+*.env
+*.toml
+key.txt
